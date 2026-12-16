@@ -1,5 +1,7 @@
 Family and caregiver effects on cognition
+
 This Stata simulation illustrates how to use did_multiplegt_stat and other_treatments() to distinguish the effect of a spouse's limitations in activities of daily living (ADL) from the effect of providing care to that spouse.
+
 Run the simulation
 Open Stata in this repository's folder. The do-file clears the data in memory, so save any open data before running it. Install the command once, then run the simulation.
 net install did_multiplegt_stat, from("https://raw.githubusercontent.com/chaisemartinPackages/did_multiplegt_stat/main/STATA") replace
