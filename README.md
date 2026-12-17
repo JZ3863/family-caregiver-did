@@ -1,4 +1,4 @@
-Family and caregiver effects on cognition
+**Family and caregiver effects on cognition**
 
 This Stata simulation illustrates how to use did_multiplegt_stat and other_treatments() to distinguish the effect of a spouse's limitations in activities of daily living (ADL) from the effect of providing care to that spouse.
 
@@ -18,3 +18,5 @@ For the family effect, the comparison uses changes in ADL while caregiving stays
 The disaggregate option reports a separate estimate for each eligible wave pair. For example, was_3 corresponds to waves 2 and 3. A missing estimate indicates that there are no eligible switchers with a matched comparison for that pair.
 
 See the did_multiplegt_stat documentation for details on the estimator and its assumptions.
+
+This dataset was simulated in Stata using code generated with ChatGPT 6.2 Sol.
